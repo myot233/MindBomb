@@ -1,0 +1,325 @@
+{
+  "main": {
+    "id": "2f86dd9cfa6f7ab4",
+    "type": "split",
+    "children": [
+      {
+        "id": "fa324389a3adcad1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "140c982c0033484c",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "创业项目/AI 文档解析设计.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AI 文档解析设计"
+            }
+          },
+          {
+            "id": "ddc009d66182fd1a",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "创业项目/AI 文档解析设计.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AI 文档解析设计"
+            }
+          },
+          {
+            "id": "9b0e02dce5ebc345",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "学习笔记/分布式事务/2PC 两阶段提交.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2PC 两阶段提交"
+            }
+          },
+          {
+            "id": "27b6a011ac4992b2",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "学习笔记/分布式事务/2PC.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "2PC"
+            }
+          },
+          {
+            "id": "a47d1de69a072345",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "学习笔记/分布式事务/3PC 三阶段提交.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3PC 三阶段提交"
+            }
+          },
+          {
+            "id": "b8a6fd74b9dd48eb",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "创业项目/更总体的图.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "更总体的图"
+            }
+          },
+          {
+            "id": "aaaa154fd78984d5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "服务外包国赛/六个实验统一.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "六个实验统一"
+            }
+          },
+          {
+            "id": "0efe592e0d7fcdfd",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "未命名.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "未命名"
+            }
+          },
+          {
+            "id": "dfd634c5c44389a1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "学习笔记/分布式事务/2PC.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "2PC"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3ff8175cdebb5479",
+    "type": "split",
+    "children": [
+      {
+        "id": "4969b1d972b1b6cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "43d0603ee04f7ba2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "843c84c0e61fb786",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "75bbe728ed04f882",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "84d90f713021d363",
+    "type": "split",
+    "children": [
+      {
+        "id": "0427052009ba7580",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c097b45631c496b6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "未命名.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "未命名 的反向链接列表"
+            }
+          },
+          {
+            "id": "a802c956cc9fe842",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "学习笔记/分布式事务/2PC.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "2PC 的出链列表"
+            }
+          },
+          {
+            "id": "635bce58db2678ab",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9ca5d54975fb987a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "学习笔记/分布式事务/2PC.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "2PC 的大纲"
+            }
+          },
+          {
+            "id": "c93defdf33bbef2a",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 689.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "obsidian-git:Open Git source control": false,
+      "webpage-html-export:Export Vault to HTML": false
+    }
+  },
+  "active": "0efe592e0d7fcdfd",
+  "lastOpenFiles": [
+    "未命名.canvas",
+    "服务外包国赛/SecLab部署架构图.md",
+    "创业项目/nuxt & mongodb 踩坑.md",
+    "创业项目/更总体的图.md",
+    "创业项目/前端页面现在的问题统计.md",
+    "创业项目/关于AI的思考图.svg",
+    "创业项目/总体图.svg",
+    "服务外包国赛/未命名.md",
+    "服务外包国赛/六个实验统一.md",
+    "创业项目/设计文档.md",
+    "学习笔记/分布式事务/2PC.md",
+    "学习笔记/分布式事务/2PC 两阶段提交.md",
+    "学习笔记/分布式事务/3PC.md",
+    "学习笔记/分布式事务/3PC 三阶段提交.md",
+    "学习笔记/分布式事务/总记.md",
+    "学习笔记/分布式事务",
+    "~$部分问题.docx",
+    "部分问题.docx",
+    "未命名 1.canvas",
+    "2025-07-28.md",
+    "服务外包国赛/部分问题 1.docx",
+    "服务外包国赛/部分问题.docx",
+    "创业项目/未命名.canvas",
+    "medias.excalidrawlib",
+    "学习笔记/未命名.md",
+    "学习笔记",
+    "服务外包国赛",
+    "创业项目",
+    "欢迎.md",
+    "Drawing 2025-07-26 17.02.03.excalidraw.md",
+    "software-architecture.excalidrawlib",
+    "Excalidraw/Drawing 2025-07-26 16.54.09.excalidraw.md"
+  ]
+}
